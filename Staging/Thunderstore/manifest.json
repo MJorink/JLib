@@ -1,0 +1,9 @@
+{
+    "name": "JLib",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/MJorink/JLib",
+    "description": "A BONELAB dependency for my code mods.",
+    "dependencies": [
+        "bonelib-BoneLib-3.2.2"
+    ]
+}
