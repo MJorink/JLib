@@ -41,6 +41,9 @@ namespace jlib
 			return entry;
 		}
 
+		// Sub-page
+		public ModPage SubPage(string name, Color color) => new ModPage(page.CreatePage(name, color), category);
+
 		// Function Entry
 		public FunctionElement Function(string name, Color color, Action action) => page.CreateFunction(name, color, action);
 

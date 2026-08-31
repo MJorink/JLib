@@ -1,5 +1,7 @@
+using System.IO;
 using System.Linq;
 using MelonLoader;
+using MelonLoader.Utils;
 using UnityEngine;
 using BoneLib;
 using BoneLib.BoneMenu;
@@ -29,8 +31,12 @@ namespace jlib
 
 		public static ModPage Register(string name, Color color)
 		{
+			// Saves prefs to UserData/Jorink/<name>.cfg
+			var folder = Path.Combine(MelonEnvironment.UserDataDirectory, "Jorink");
+			Directory.CreateDirectory(folder);
+
 			var category = MelonPreferences.CreateCategory(name);
-			category.SetFilePath(name);
+			category.SetFilePath(Path.Combine(folder, name + ".cfg"));
 
 			return new ModPage(rootPage.CreatePage(name, color), category);
 		}
