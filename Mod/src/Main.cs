@@ -13,8 +13,8 @@ namespace jlib
 	{
 		public const string Version = "1.0.0";
 
-		public Page rootPage;
-		public Player_Health playerHealth;
+		public static Page rootPage;
+		public static Player_Health playerHealth;
 
 		public override void OnInitializeMelon()
 		{
@@ -29,7 +29,7 @@ namespace jlib
 			playerHealth = Player.RigManager.health.TryCast<Player_Health>();
 		}
 
-		public ModPage Register(string name, Color color)
+		public static ModPage Register(string name, Color color)
 		{
 			// Saves prefs to UserData/Jorink/<name>.cfg
 			var folder = Path.Combine(MelonEnvironment.UserDataDirectory, "Jorink");
