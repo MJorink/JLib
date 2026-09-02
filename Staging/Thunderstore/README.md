@@ -1,5 +1,5 @@
 # JLib
-A BONELAB dependency for my code mods. <br>
+A dependency for my BONELAB code mods.
 
 ## Discord Server
 Join the Discord server to chat, give suggestions, report issues, and get sneak peeks! <br>
