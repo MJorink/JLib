@@ -16,11 +16,18 @@ namespace jlib
 		public static Page rootPage;
 		public static Player_Health playerHealth;
 
+		public static bool isFusionInstalled;
+
 		public override void OnInitializeMelon()
 		{
 			rootPage = Page.Root.CreatePage("Jorink", Color.red);
 
 			Hooking.OnLevelLoaded += OnLevelLoaded;
+		}
+
+		public override void OnLateInitializeMelon()
+		{
+			isFusionInstalled = FindMelon("LabFusion", "Lakatrazz") != null;
 		}
 
 		// I TryCast it once here and then use this across mods.
